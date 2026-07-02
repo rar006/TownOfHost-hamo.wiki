@@ -1,2 +1,2 @@
 Welcome to the TownOfHost-hamo wiki!
-<img width="789" height="410" alt="77_20260702184105" src="https://github.com/user-attachments/assets/c8c450bf-738a-4201-8d5d-7cf654542125" />
+<img width="1280" height="720" alt="76_20260702183711" src="https://github.com/user-attachments/assets/d12db098-2b03-400c-9cbb-b8817409843f" />
