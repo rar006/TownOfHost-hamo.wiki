@@ -16,7 +16,7 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoで追加された役職</h4>
-・ [[イビルゲッサー]]<br>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%A4%E3%83%93%E3%83%AB%E3%82%B2%E3%83%83%E3%82%B5%E3%83%BC/イビルゲッサー">イビルゲッサー</a></li>
 ・ [[イビルムービング]]<br>
 ・ [[ミニマリスト]]<br>
 ・ [[自爆魔]]<br>
