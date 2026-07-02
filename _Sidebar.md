@@ -15,20 +15,21 @@
 ### [[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
-<h4>TOH-Pkoで追加された役職</h4>
+<h4>TOH-Pkoの役職</h4>
 ※TOH-PKOのWikiページに移動します<br>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲">波動砲</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ダブルキラー">ダブルキラー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/侍">侍</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/テレポーター">テレポーター</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/エボルバー">エボルバー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チェイサー">チェイサー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲">波動砲</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ダブルキラー">ダブルキラー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/侍">侍</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/テレポーター">テレポーター</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/エボルバー">エボルバー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チェイサー">チェイサー</a></li>
 <h4>TOH・TOHKの役職</h4>
+
 ※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
@@ -88,11 +89,11 @@
 </details>
 <details close>
 <summary>マッドメイト系役職</summary>
-<h4>TOH-Pkoで追加された役職</h4>
-・ [[マッドシェリフ]]<br>
-・ [[黒猫]]<br>
-・ [[マッドメイト系役職について]]<br>
+<h4>TOH-Pkoの役職</h4>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マッドシェリフ">マッドシェリフ</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/黒猫">黒猫</a></li>
 <h4>TOH・TOHKの役職</h4>
+
 ※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト">マッドメイト</a></li>
@@ -115,26 +116,26 @@
 </details>
 <details close>
 <summary>クルーメイト陣営</summary>
-<h4>TOH-Pkoで追加された役職</h4>
-・ [[ナイスイレイサー]]<br>
-・ [[ナイスゲッサー]]<br>
-・ [[ナイス猫又]]<br>
-・ [[ナイステレポーター]]<br>
-・ [[ナイスワーカホリック]]<br>
-・ [[魔法少女]]<br>
-・ [[村長]]<br>
-・ [[あやしい占い師]]<br>
-・ [[霊媒師]]<br>
-・ [[ニムロッド]]<br>
-・ [[ワルキューレ]]<br>
-・ [[さつまといも]]<br>
-・ [[賢者]]<br>
-・ [[子方]]<br>
-・ [[ラビット]]<br>
-・ [[サンタ]]<br>
-・ [[ムービング]]<br>
-・ [[プクプク]]<br>
-・ [[ヒッチハイカー]]<br>
+<h4>TOH-Pkoの役職</h4>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー">ナイスイレイサー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスゲッサー">ナイスゲッサー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイス猫又">ナイス猫又</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイステレポーター">ナイステレポーター</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスワーカホリック">ナイスワーカホリック</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/魔法少女">魔法少女</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/村長">村長</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/あやしい占い師">あやしい占い師</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/霊媒師">霊媒師</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ニムロッド">ニムロッド</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ワルキューレ">ワルキューレ</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/さつまといも">さつまといも</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/賢者">賢者</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/子方">子方</a></li>　
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ラビット">ラビット</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/サンタ">サンタ</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ムービング">ムービング</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/プクプク">プクプク</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ヒッチハイカー">ヒッチハイカー</a></li>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 
 ※TOH-KのWikiページへ移動します
@@ -191,23 +192,25 @@
 </details>
 <details close>
 <summary>ニュートラル陣営</summary>
-<h4>TOH-Pkoで追加された役職</h4>
-・ [[波動砲ジャッカル]]<br>
-・ [[スクラッチャー]]<br>
-・ [[チャッター]]<br>
-・ [[キューピッド]]<br>
-・ [[イーター]]<br>
-・ [[爆ぜ師]]<br>
-・ [[ゾンビ]]<br>
-・ [[神]]<br>
-・ [[陰陽師]]<br>
-・ [[フリーター]]<br>
-・ [[マグロ]]<br>
-・ [[スペランカー]]<br>
-・ [[パブロフのオーナー]]<br>
-・ [[スタンドマスター]]<br>
-・ [[忘却者]]<br>
-・ [[バットガール]]<br>
+<h4>TOH-hmで追加された役職
+・[[コネクター]]<br>
+<h4>TOH-Pkoの役職</h4>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル">波動砲ジャッカル</a></li>　
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スクラッチャー">スクラッチャー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チャッター">チャッター</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/キューピッド">キューピッド</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イーター">イーター</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/爆ぜ師">爆ぜ師</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ゾンビ">ゾンビ</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/神">神</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/陰陽師">陰陽師</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/フリーター">フリーター</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マグロ">マグロ</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スペランカー">スペランカー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/パブロフのオーナー">パブロフのオーナー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンドマスター">スタンドマスター</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/忘却者">忘却者</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/バッドガール">バッドガール</a></li>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -248,8 +251,9 @@
 
 <details close>
 <summary>コンビネーション役職</summary>
+<h4>TOHPKOの役職
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/三つ子">三つ子</a></li>
 <h4>TOH・TOHKの役職</h4>
-・[[三つ子]]<br>
 <h4></h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -266,10 +270,10 @@
 <summary>属性</summary>
 <h4>TOH-Pkoで追加された属性</h4>
 ・ ==Debuff==<br>
-・ [[セキュアラー]]<br>
-・ [[シーラー]]<br>
-・ [[スタミナー]]<br>
-・ [[ジャンボ]]<br>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/セキュアラー">セキュアラー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/シーラー">シーラー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スタミナー">スタミナー</a></li>
+　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジャンボ">ジャンボ</a></li>
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
 
@@ -344,6 +348,7 @@
 </ul>
 <ul>
 クルーメイト(TOHPKO)<br>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/シェリフの仕様変更">[[シェリフの仕様変更]]</a></li>
 <li>[[シェリフの仕様変更]]</li>
 <li>[[シーアの追加設定]]</li>
 <li>[[パン屋の追加設定]]</li>
