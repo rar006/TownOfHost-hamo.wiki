@@ -338,20 +338,20 @@
 </details>
 
 <details close>
-<summary>TOH-Pkoの追加設定/仕様変更</summary>
+<summary>追加設定/仕様変更</summary>
 <ul>
-インポスター<br>
+インポスター(TOHPKO)<br>
 <li>==なし==</li><br>
 </ul>
 <ul>
-クルーメイト<br>
+クルーメイト(TOHPKO)<br>
 <li>[[シェリフの仕様変更]]</li>
 <li>[[シーアの追加設定]]</li>
 <li>[[パン屋の追加設定]]</li>
 <li>[[シャイボーイの仕様変更]]</li>
 </ul>
 <ul>
-ニュートラル<br>
+ニュートラル(TOHPKO)<br>
 <li>[[ジャッカルドールの追加設定]]</li>
 <li>[[ジェスターの追加設定]]</li>
 <li>[[オポチュニストの追加設定]]</li>
