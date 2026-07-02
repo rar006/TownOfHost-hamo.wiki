@@ -1,4 +1,4 @@
-[Home](https://github.com/satokazoku/TownOfHost-Pko/wiki)<br>
+[Home](https://github.com/rar006/TownOfHost-hamo/wiki)<br>
 ・[[Mod導入方法]]<br>
 ・[[アップデート方法]]<br>
 ・[[バグ報告の仕方]]<br>
