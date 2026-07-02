@@ -193,6 +193,7 @@
 <details close>
 <summary>ニュートラル陣営</summary>
 <h4>TOH-hmで追加された役職
+
 ・[[コネクター]]<br>
 <h4>TOH-Pkoの役職</h4>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル">波動砲ジャッカル</a></li>　
