@@ -20,15 +20,14 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
-・ 
-・ [[波動砲]]<br>
-・ [[ダブルキラー]]<br>
-・ [[侍]]<br>
-・ [[テレポーター]]<br>
-・ [[エボルバー]]<br>
-・ [[ビギナーインポスター]]<br>
-・ [[タイムリーパー]]<br>
-・ [[チェイサー]]<br>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲">波動砲</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ダブルキラー">ダブルキラー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/侍">侍</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/テレポーター">テレポーター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/エボルバー">エボルバー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チェイサー">チェイサー</a></li>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
