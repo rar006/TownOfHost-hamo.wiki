@@ -16,10 +16,11 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoで追加された役職</h4>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki//イビルゲッサー">イビルゲッサー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%A4%E3%83%93%E3%83%AB%E3%83%A0%E3%83%BC%E3%83%93%E3%83%B3%E3%82%B0/イビルムービング">イビルムービング</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9F%E3%83%8B%E3%83%9E%E3%83%AA%E3%82%B9%E3%83%88/ミニマリスト">ミニマリスト</a></li>
-・ [[自爆魔]]<br>
+※TOH-PKOのWikiページに移動します<br>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
+・ 
 ・ [[波動砲]]<br>
 ・ [[ダブルキラー]]<br>
 ・ [[侍]]<br>
