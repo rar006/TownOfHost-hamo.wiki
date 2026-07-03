@@ -16,11 +16,12 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-hmで追加された役職</h4>
-
+<ul>
 ・[[悪役の狼]]<br>
 ・[[ブラックビジョナー]]<br>
+</ul>
 <h4>TOH-Pkoの役職</h4>
-
+<ul>
 ※TOH-PKOのWikiページに移動します<br>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>　
@@ -33,6 +34,7 @@
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>　
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チェイサー">チェイサー</a></li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 
 ※TOH-KのWikiページへ移動します<br>
