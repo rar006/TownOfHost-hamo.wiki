@@ -21,8 +21,8 @@
 ・[[ブラックビジョナー]]<br>
 
 <h4>TOH-Pkoの役職</h4>
-<ul>
 ※TOH-PKOのWikiページに移動します<br>
+<ul>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>　
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
