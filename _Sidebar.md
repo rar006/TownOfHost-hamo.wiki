@@ -15,7 +15,12 @@
 ### [[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
+<h4>TOH-hmで追加された役職</h4>
+
+・[[悪役の狼]]<br>
+・[[ブラックビジョナー]]<br>
 <h4>TOH-Pkoの役職</h4>
+
 ※TOH-PKOのWikiページに移動します<br>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>　
@@ -89,6 +94,8 @@
 </details>
 <details close>
 <summary>マッドメイト系役職</summary>
+<h4>TOH-hmで追加された役職</h4>
+
 <h4>TOH-Pkoの役職</h4>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マッドシェリフ">マッドシェリフ</a></li>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/黒猫">黒猫</a></li>
@@ -116,6 +123,8 @@
 </details>
 <details close>
 <summary>クルーメイト陣営</summary>
+<h4>TOH-hmで追加された役職</h4>
+
 <h4>TOH-Pkoの役職</h4>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー">ナイスイレイサー</a></li>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスゲッサー">ナイスゲッサー</a></li>
@@ -195,6 +204,7 @@
 <h4>TOH-hmで追加された役職
 
 ・[[コネクター]]<br>
+・[[スリーパー]]<br>
 <h4>TOH-Pkoの役職</h4>
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル">波動砲ジャッカル</a></li>　
 　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スクラッチャー">スクラッチャー</a></li>
