@@ -16,10 +16,10 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-hmで追加された役職</h4>
-<ul>
+
 ・[[悪役の狼]]<br>
 ・[[ブラックビジョナー]]<br>
-</ul>
+
 <h4>TOH-Pkoの役職</h4>
 <ul>
 ※TOH-PKOのWikiページに移動します<br>
