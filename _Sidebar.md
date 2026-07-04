@@ -271,7 +271,9 @@
 <details close>
 <summary>コンビネーション役職</summary>
 <h4>TOHPKOの役職
+<ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/三つ子">三つ子</a></li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
