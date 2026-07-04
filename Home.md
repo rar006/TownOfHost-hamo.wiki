@@ -4,7 +4,7 @@ Welcome to the TownOfHost-hamo wiki!
 
 TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます<br>
 
-### ！このwikiに記載されている内容は予告なく変更される可能性があります！<br>
+### ⚠このwikiに記載されている内容は予告なく変更される可能性があります⚠<br>
 ***
 
 # Town Of Host-hamo
