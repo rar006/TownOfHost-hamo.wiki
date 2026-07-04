@@ -2,12 +2,12 @@ Welcome to the TownOfHost-hamo wiki!
 
 
 <img width="700" height="300" alt="78_20260702190551" src="https://github.com/user-attachments/assets/f2f51304-9a8c-4132-a683-37af9395acf6" />
-
+![image](https://github.com/user-attachments/assets/f2f51304-9a8c-4132-a683-37af9395acf6)
 
 TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます<br>
 
-## ！このwikiに記載されている内容は予告なく変更される可能性があります！<br>
-
+### ！このwikiに記載されている内容は予告なく変更される可能性があります！<br>
+***
 
 # Town Of Host-hamo
 
