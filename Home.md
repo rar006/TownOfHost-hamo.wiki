@@ -4,22 +4,23 @@ Welcome to the TownOfHost-hamo wiki!
 <img width="700" height="300" alt="78_20260702190551" src="https://github.com/user-attachments/assets/f2f51304-9a8c-4132-a683-37af9395acf6" />
 
 
-TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます
+TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます<br>
 
-このWikiではTOH-Pkoのことについて紹介していくよ！<br>
-誤字脱字は多分ないと思うけど、あったら指摘してくれると嬉しいです！
+！このwikiに記載されている内容は予告なく変更される可能性があります！<br>
 
-# Town Of Host-Pko
+
+# Town Of Host-hamo
 
 ## この Mod について
 
 この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"は一切関与していません。<br>
 この Mod の問題などに関して公式に問い合わせないでください。<br>
 
-この Mod はTOH,TOHKに役職や機能など追加したModです<br>
-TOH-Pkoで起きたバグは本家や他MODには報告しないでまずはTOH-Pkoに報告してください。<br>
+この Mod はTOH,TOHK,TOH-Pkoに役職や機能など追加したModです<br>
+TOH-hamoで起きたバグは本家や他MODには報告しないでまずはTOH-hamoに報告してください。<br>
 
-また、TOH-Pkoに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/PQ5CrVHC25)でのみ受け付けております。<br>
+また、TOH-hamoに関する質問、バグ報告は、[TOH-hamo公式Discord](https://discord.gg/zEr5SPj7QU)で受け付けております。<br>
+開発者の配信等もあるため、そちらで質問しても構いません
 
 ## 公式ディスコードサーバーについて
 
@@ -28,7 +29,7 @@ TOH-Pkoで起きたバグは本家や他MODには報告しないでまずはTOH-
 ・提案<br>
 ・バグ報告<br>
 などが主に可能です。<br>
-提案やバグ報告はここでのみ受け付けています<br>
+提案やバグ報告はここで受け付けています<br>
 
 ## リリース
 AmongUsバージョン : **17.3.0**~<br>
@@ -39,7 +40,7 @@ AmongUsバージョン : **17.3.0**~<br>
 -----------------------------------------------
 
 **【絶対に読むんだ】**<br>
-Town Of Host-Pkoの利用をもって"処罰に値する利用方法"内で記載されている<br>
+Town Of Host-hamoの利用をもって"処罰に値する利用方法"内で記載されている<br>
 行動をしないと誓い,<br>
 処罰に値する利用を行った場合はいかなる場合でも処罰を受け入れるものとします。<br>
 
@@ -52,6 +53,6 @@ Modが使えなくなるよ!<br>
 その処罰に値する利用方法をしないよ！！<br>
 ってことです。
 
-**TownOfHost-Pkoの開発者**<br>
-　しぇとこch<br>
+**TownOfHost-hamoの開発者**<br>
+　haru<br>
 　　[Youtube](https://youtube.com/channel/UCM1gs89uwjOJF3EcVc1ZEOA?si=a1ffdwsBjGbJKig6)<br>
