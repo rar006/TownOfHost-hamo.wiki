@@ -95,7 +95,7 @@
 <details close>
 <summary>マッドメイト系役職</summary>
 <h4>TOH-hmで追加された役職</h4>
-
+・ [[マッドカイザー]]
 <h4>TOH-Pkoの役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マッドシェリフ">マッドシェリフ</a></li>
