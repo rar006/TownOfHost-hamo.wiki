@@ -6,7 +6,7 @@ Welcome to the TownOfHost-hamo wiki!
 
 TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます<br>
 
-！このwikiに記載されている内容は予告なく変更される可能性があります！<br>
+## ！このwikiに記載されている内容は予告なく変更される可能性があります！<br>
 
 
 # Town Of Host-hamo
@@ -38,20 +38,12 @@ AmongUsバージョン : **17.3.0**~<br>
 
 -----------------------------------------------
 
-**【絶対に読むんだ】**<br>
-Town Of Host-hamoの利用をもって"処罰に値する利用方法"内で記載されている<br>
-行動をしないと誓い,<br>
-処罰に値する利用を行った場合はいかなる場合でも処罰を受け入れるものとします。<br>
-
------------------------------------------------
-
-要するに<br>
-上の【処罰に値する利用方法】の行動をしたら<br>
-Modが使えなくなるよ!<br>
-このMod使うならMod使えなくなっても受け入れるし、<br>
-その処罰に値する利用方法をしないよ！！<br>
-ってことです。
-
-**TownOfHost-hamoの開発者**<br>
-　haru<br>
-　　[Youtube](https://youtube.com/channel/UCM1gs89uwjOJF3EcVc1ZEOA?si=a1ffdwsBjGbJKig6)<br>
+**TownOfHost-hamoの開発者・管理者**<br>
+ rar(最高責任者)
+　
+　まっちゃ(Bot系統の最高責任者)
+　
+　haru(開発者)<br>
+　　[Youtube](https://www.youtube.com/@harudayo1210)<br>
+ yuki(管理者)
+　本当に紹介するものがないので:[[おまけ]]
