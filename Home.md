@@ -34,8 +34,7 @@ TOH-hamoで起きたバグは本家や他MODには報告しないでまずはTOH
 ## リリース
 AmongUsバージョン : **17.3.0**~<br>
 
-**最新版は[こちら](https://github.com/satokazoku/TownOfHost-Pko/releases/latest)**<br>
-過去バージョンは[こちら](https://github.com/satokazoku/TownOfHost-Pko/releases)<br>
+過去バージョンは[こちら](https://github.com/rar006/TownOfHost-hamo/releases)<br>
 
 -----------------------------------------------
 
