@@ -128,6 +128,7 @@
 <h4>TOH-hmで追加された役職</h4>
 
 <h4>TOH-Pkoの役職</h4>
+<ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー">ナイスイレイサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスゲッサー">ナイスゲッサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイス猫又">ナイス猫又</a></li>
@@ -147,6 +148,7 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ムービング">ムービング</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/プクプク">プクプク</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ヒッチハイカー">ヒッチハイカー</a></li>
+</ul>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 
 ※TOH-KのWikiページへ移動します
@@ -209,6 +211,7 @@
 ・[[スリーパー]]<br>
 
 <h4>TOH-Pkoの役職</h4>
+<ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル">波動砲ジャッカル</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スクラッチャー">スクラッチャー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チャッター">チャッター</a></li>
@@ -225,6 +228,7 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンドマスター">スタンドマスター</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/忘却者">忘却者</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/バッドガール">バッドガール</a></li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -269,14 +273,14 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/三つ子">三つ子</a></li>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
-
+<ul>
 <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドライバーとブレイド">ドライバーとブレイド</a></li>
 <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アサシンとマーリン">アサシンとマーリン</a></li>
 <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/愚か者と鵺">愚か者と鵺</a></li>
 <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/片思い">片思い</a></li>
 <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラバーズ">ラバーズ</a></li>
 <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/双子">双子</a></li>
-
+</ul>
 </details>
 
 <details close>
