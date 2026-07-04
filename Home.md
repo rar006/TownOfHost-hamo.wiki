@@ -37,11 +37,11 @@ AmongUsバージョン : **17.3.0**~<br>
 -----------------------------------------------
 
 **TownOfHost-hamoの開発者・管理者**<br>
- rar(最高責任者)
-　
-　まっちゃ(Bot系統の最高責任者)
-　
 　haru(開発者)<br>
 　　[Youtube](https://www.youtube.com/@harudayo1210)<br>
+ rar(鯖責任者)<br>
+　<br>
+　まっちゃ(Bot関係責任者)<br>
+　<br>
  yuki(管理者)
 　本当に紹介するものがないので:[[おまけ]]
