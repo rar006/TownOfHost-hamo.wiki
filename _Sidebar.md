@@ -270,7 +270,7 @@
 
 <details close>
 <summary>コンビネーション役職</summary>
-<h4>TOHPKOの役職
+<h4>TOHPKOの役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/三つ子">三つ子</a></li>
 </ul>
