@@ -16,24 +16,22 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-hmで追加された役職</h4>
-
 ・[[悪役の狼]]<br>
 ・[[ブラックビジョナー]]<br>
-
 <h4>TOH-Pkoの役職</h4>
 ※TOH-PKOのWikiページに移動します<br>
 <ul>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>　
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲">波動砲</a></li>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ダブルキラー">ダブルキラー</a></li>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/侍">侍</a></li>　
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/テレポーター">テレポーター</a></li>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/エボルバー">エボルバー</a></li>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>　
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
-　<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チェイサー">チェイサー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲">波動砲</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ダブルキラー">ダブルキラー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/侍">侍</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/テレポーター">テレポーター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/エボルバー">エボルバー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チェイサー">チェイサー</a></li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 
