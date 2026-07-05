@@ -288,6 +288,9 @@
 
 <details close>
 <summary>属性</summary>
+<h4>TOH-hmで追加された属性</h4>
+・　[[サレンダー]]<br>
+・　[[レポーティング]]<br>
 <h4>TOH-Pkoで追加された属性</h4>
 <ul>
 <li>==Debuff==</li>
