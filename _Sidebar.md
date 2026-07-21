@@ -367,4 +367,4 @@
 
 <details close>
 <summary>追加設定/仕様変更</summary>
-まだなにもない。
+[[シェリフの追加設定]]
