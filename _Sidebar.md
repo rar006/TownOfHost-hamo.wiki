@@ -17,6 +17,7 @@
 <h4>TOH-hmで追加された役職</h4>
 ・[[悪役の狼]]<br>
 ・[[ブラックビジョナー]]<br>
+・ [イビルコマンダー]]<br>
 <h4>TOH-Pkoの役職</h4>
 ※TOH-PKOのWikiページに移動します<br>
 <ul>
@@ -125,8 +126,8 @@
 <details close>
 <summary>クルーメイト陣営</summary>
 <h4>TOH-hmで追加された役職</h4>
-・ [[レジェンドスター]]
-・ [[ノーチラス]]
+・ [[レジェンドスター]]<br>
+・ [[ノーチラス]]<br>
 <h4>TOH-Pkoの役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー">ナイスイレイサー</a></li>
