@@ -126,6 +126,7 @@
 <summary>クルーメイト陣営</summary>
 <h4>TOH-hmで追加された役職</h4>
 ・ [[レジェンドスター]]
+・ [[ノーチラス]]
 <h4>TOH-Pkoの役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー">ナイスイレイサー</a></li>
