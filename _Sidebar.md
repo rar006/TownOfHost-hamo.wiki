@@ -243,11 +243,13 @@
 ・[[アライグマ]]<br>
 ・[[ダークシェリフ]]<br>
 ・[[ハトホル/セクメト]]<br>
-<h4>TOH-Pkoで仕様が変更された役職</h4>
+<h4>TOH-hamoで仕様が変更された役職</h4>
+<ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジャッカルドール(Pko)">ジャッカルドール(Pko)</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジェスター(Pko)">ジェスター(Pko)</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/オポチュニスト(PKo)">オポチュニスト(PKO)</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/バケネコ(Pko)">バケネコ(Pko)</a></li>
+</ul>
 <h4>TOH-Pkoの役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル">波動砲ジャッカル</a></li>
