@@ -425,4 +425,4 @@
 </details>
 
 ***
-･[TOH-hmフォークガイドライン](https://github.com/rar006/TownOfHost-hamo/wiki/TOH%E2%80%90hm%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3)<br>
+･[TOH-hmフォークガイドライン]
