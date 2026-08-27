@@ -420,3 +420,6 @@
 <details close>
 <summary>追加設定/仕様変更</summary>
 [[シェリフの追加設定]]
+
+***
+･[[TOH-hmフォークガイドライン]]<br>
