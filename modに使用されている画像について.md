@@ -41,4 +41,4 @@ Resourcesファイル内の'ShowOption','pin'<br>
 
 ***
 <br>
-2026/8/27  rar06
+2026/8/27  rar
