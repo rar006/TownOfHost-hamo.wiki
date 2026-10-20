@@ -15,7 +15,7 @@ TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます<
 この Mod の問題などに関して公式に問い合わせないでください。<br>
 
 この Mod はTOH,TOHK,TOH-Pkoに役職や機能など追加したModです<br>
-TOH-hmで起きたバグは本家や他MODには報告しないでまずはTOH-hamoに報告してください。<br>
+TOH-hmで起きたバグは本家や他MODには報告しないでまずはTOH-hmに報告してください。<br>
 
 また、TOH-hmに関する質問、バグ報告は、[TOH-hm公式Discord](https://discord.gg/zEr5SPj7QU)で受け付けております。<br>
 開発者の配信等もあるため、そちらで質問しても構いません
