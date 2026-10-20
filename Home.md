@@ -7,7 +7,7 @@ TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます<
 ### ⚠このwikiに記載されている内容は予告なく変更される可能性があります⚠<br>
 ***
 
-# Town Of Host-hamo
+# Town Of Host-hm
 
 ## この Mod について
 
@@ -15,14 +15,20 @@ TOHK様及びTOHPKO様の役職はサイドバーよりご覧いただけます<
 この Mod の問題などに関して公式に問い合わせないでください。<br>
 
 この Mod はTOH,TOHK,TOH-Pkoに役職や機能など追加したModです<br>
-TOH-hamoで起きたバグは本家や他MODには報告しないでまずはTOH-hamoに報告してください。<br>
+TOH-hmで起きたバグは本家や他MODには報告しないでまずはTOH-hamoに報告してください。<br>
 
-また、TOH-hamoに関する質問、バグ報告は、[TOH-hamo公式Discord](https://discord.gg/zEr5SPj7QU)で受け付けております。<br>
+また、TOH-hmに関する質問、バグ報告は、[TOH-hm公式Discord](https://discord.gg/zEr5SPj7QU)で受け付けております。<br>
 開発者の配信等もあるため、そちらで質問しても構いません
+# 現在、Wikiに使用するイントロ画像を募集しています！！
+Wikiの各役職説明欄に添付されているイントロ画像を、TOH-hmで募集しています。<br>
+- Among Us内でのスキンを多く所持している方
+- MODの導入が可能な方
+- TOH-hmのDiscordサーバーに加入してる方・できる方<br>
+この3つの条件に当てはまる方は、ぜひ上記のDiscordサーバーに参加していただき、責任者・管理者にお問い合わせください！<br>
+お待ちしております！！
+## 公式Discordサーバーについて
 
-## 公式ディスコードサーバーについて
-
-ディスコードサーバーでは<br>
+Discordサーバーでは<br>
 ・雑談・質問<br>
 ・提案<br>
 ・バグ報告<br>
@@ -36,7 +42,7 @@ AmongUsバージョン : **17.3.0**~<br>
 
 -----------------------------------------------
 
-**TownOfHost-hamoの開発者・管理者**<br>
+**TownOfHost-hmの開発者・管理者**<br>
  haru(開発者・TOH-hmの最高責任者)<br>
 　[Youtube](https://www.youtube.com/@harudayo1210)<br>
  rar(鯖責任者)<br>
