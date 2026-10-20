@@ -1,6 +1,6 @@
 # はじめに
 画像についての注意事項は**告知なく**随時更新を行う可能性があります。
-更新後に、注意事項に違反してしまっていた方は、discord等でのdmをお願いいたします。
+更新後に、注意事項に違反してしまっていた方は、Discord等でのDMをお願いいたします。
 
 # Resoueフォルダ内の画像について
 Buttonフォルダ、Labelフォルダ、Tabフォルダ(一部除く)<br>
@@ -24,15 +24,15 @@ Resourcesファイル内の'ShowOption','pin'<br>
 ## 要相談
 以下の使用は、discord等で関係者及び絵師様のの相談を行ってください。<br>
 ・SNSのアイコン及びヘッダー等に使用したい場合<br>
-・TownOfHost-hmのフォークで使用する場合(配布、リリース、配信等、SNS等で他人に見られる可能性がある場合等、連絡してください)<br>
-・TownOfHost-hm以外のMod・サービスで使用する場合(身内間のMod・サービスでも連絡してください)<br>
+・TownOfHost-hamoのフォークで使用する場合(配布、リリース、配信等、SNS等で他人に見られる可能性がある場合等、連絡してください)<br>
+・TownOfHost-hamo以外のMod・サービスで使用する場合(身内間のMod・サービスでも連絡してください)<br>
 ・Discord等での絵文字/スタンプにする場合<br>
 ・その他ここに記載がない使用方法<br>
-### 上記に当てはまる場合は[公式discordserver](https://discord.gg/Bv8XRBvCXW)で直接連絡ください。<br>
+### 上記に当てはまる場合は[TOH-hm公式Discordサーバー](https://discord.gg/Bv8XRBvCXW)で直接連絡ください。<br>
 ## 自由使用が可能な例
-・**TownOfHost-hmを使用している**動画または配信のサムネイルでの使用 ※TownOfHost-hmの動画/配信じゃないのに使うのはNG<br>
-・**転載でなく、TownOfHost-hmを使用している**募集画像等で使用する<br>
-(SNS等でhamoを使用して告知する時に自分で作った画像添付は可能です。画像を**そのまま掲載する**のはNG)<br>
+・**TownOfHost-hamoを使用している**動画または配信のサムネイルでの使用 ※TownOfHost-hamoの動画/配信じゃないのに使うのはNG<br>
+・**転載でなく、TownOfHost-hamoを使用している**募集画像等で使用する<br>
+(SNS等でTownOfHost-hamoを使用して告知する時に自分で作った画像添付は可能です。画像を**そのまま掲載する**のはNG)<br>
 
 ***
 
@@ -42,3 +42,4 @@ Resourcesファイル内の'ShowOption','pin'<br>
 ***
 <br>
 2026/8/27 17:42 rar
+修正　2026/10/21 2:27
