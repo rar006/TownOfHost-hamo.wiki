@@ -45,7 +45,7 @@ AmongUsバージョン : **17.3.0**~<br>
 **TownOfHost-hmの開発者・管理者**<br>
  haru(開発者・TOH-hmの最高責任者)<br>
 　[Youtube](https://www.youtube.com/@harudayo1210)<br>
- rar(鯖責任者)<br>
+ rar(管理者)<br>
 　<br>
  まっちゃ(Bot関係責任者)<br>
 　<br>
