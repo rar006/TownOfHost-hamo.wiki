@@ -176,6 +176,8 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/パン屋(Pko)">パン屋(Pko)</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/毒入りパン屋">毒入りパン屋</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/トイレファン(Pko)">トイレファン(Pko)</a></li>
+</ul>
+
 <h4>TOH-Pkoの役職</h4>
 <ul>
 
