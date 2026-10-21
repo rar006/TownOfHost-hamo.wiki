@@ -56,8 +56,8 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ホオジロザメ">ホオジロザメ</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルバインダー">ソウルバインダー</a></li>
-&<br>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">ソウルスレイブ</a></li>
+<li><a
+href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">ソウルスレイブ</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/プレデター">プレデター</a></li>
 
 </ul>
