@@ -29,23 +29,35 @@
 <h4>TOH-Pkoの役職</h4>
 ※TOH-PKOのWikiページに移動します<br>
 <ul>
+
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルゲッサー">イビルゲッサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルムービング">イビルムービング</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルリンカー">イビルリンカー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/自爆魔">自爆魔</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スモークメーカー">ミニマリスト</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スウーパー">スウーパー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イビルスタンドマスター">イビルスタンドマスター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ボマー">ボマー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/自爆魔">自爆魔</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/セイレーン">セイレーン</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲">波動砲</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ダブルキラー">ダブルキラー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ロケット">ロケット</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/侍">侍</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/テレポーター">テレポーター</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/エボルバー">エボルバー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/魔術師">魔術師</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ロケット">ロケット</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジャグラー">ジャグラー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マスマーダー">マスマーダー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チェイサー">チェイサー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スモークメーカー">スモークメーカー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スゥーパー">スゥーパー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/テレポーター">テレポーター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ビギナーインポスター">ビギナーインポスター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/エボルバー">エボルバー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/タイムリーパー">タイムリーパー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ヘイトキラー">ヘイトキラー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ホオジロザメ">ホオジロザメ</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルバインダー＆ソウルスレイブ">ソウルバインダー＆ソウルスレイブ</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/プレデター">プレデター</a></li>
+
 </ul>
 <h4>TOH・TOHKの役職</h4>
 
