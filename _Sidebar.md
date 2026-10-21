@@ -405,9 +405,13 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 ・[[べトレイゲッサー]]<br>
 <h4>TOH-Pkoで追加された属性</h4>
 <ul>
+<li>==Buff==</li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/カルテ">カルテ</a></li>
 <li>==Debuff==</li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/セキュアラー">セキュアラー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/シーラー">シーラー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/シルバーブザー">シルバーブザー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ボーダー">ボーダー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スタミナー">スタミナー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジャンボ">ジャンボ</a></li>
 </ul>
