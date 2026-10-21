@@ -177,8 +177,8 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/毒入りパン屋">毒入りパン屋</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/トイレファン(Pko)">トイレファン(Pko)</a></li>
 <h4>TOH-Pkoの役職</h4>
+<ul>
 
-</ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー">ナイスイレイサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスゲッサー">ナイスゲッサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイス猫又">ナイス猫又</a></li>
