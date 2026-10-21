@@ -129,8 +129,6 @@
 ・[[マッドセンダー]]<br>
 <h4>TOH-Pkoの役職</h4>
 <ul>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マッドシェリフ">マッドシェリフ</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/黒猫">黒猫</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ブラックサンタ">ブラックサンタ</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マッドサイコ">マッドサイコ</a></li>
 </ul>
@@ -173,33 +171,47 @@
 ・[[センダー]]<br>
 <h4>TOH-Pkoで仕様が変更された役職</h4>
 <ul>
+
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/シェリフ(Pko)">シェリフ(Pko)</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/パン屋(Pko)">パン屋(Pko)</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/毒入りパン屋">毒入りパン屋</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/トイレファン(Pko)">トイレファン(Pko)</a></li>
 <h4>TOH-Pkoの役職</h4>
+
+</ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー">ナイスイレイサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスゲッサー">ナイスゲッサー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイス猫又">ナイス猫又</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイストラッパー">ナイストラッパー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスリンカー">ナイスリンカー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイストラッパー">ナイストラッパー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイステレポーター">ナイステレポーター</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスワーカホリック">ナイスワーカホリック</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/魔法少女">魔法少女</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/村長">村長</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲シェリフ">波動砲シェリフ</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ハンター">ハンター</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/あやしい占い師">あやしい占い師</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/霊媒師">霊媒師</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジェイラー">ジェイラー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ニムロッド">ニムロッド</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ワルキューレ">ワルキューレ</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/さつまといも">さつまといも</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/牛乳屋">牛乳屋</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/賢者">賢者</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/子方">子方</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/迷者">迷者</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/英雄">英雄</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/罪人">罪人</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/弔人">弔人</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ブラインダー">ブラインダー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ラビット">ラビット</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/サンタ">サンタ</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/地蔵">地蔵</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ムービング">ムービング</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/セントリー">セントリー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/プクプク">プクプク</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ヒッチハイカー">ヒッチハイカー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ブーストライター">ブーストライター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/魔法少女">魔法少女</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/子方">子方</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/盲信者">盲信者</a></li>
+
 </ul>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 
