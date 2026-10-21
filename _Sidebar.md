@@ -288,7 +288,7 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 ・[[ダオシー(+キョンシー)]]<br>
 ・[[カタリスト(+コンダクター)]]<br>
 ・[[パリティ]]<br>
-<h4>TOH-hamoで仕様が変更された役職</h4>
+<h4>TOH-pkoで仕様が変更された役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジャッカルドール(Pko)">ジャッカルドール(Pko)</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ジェスター(Pko)">ジェスター(Pko)</a></li>
@@ -297,31 +297,39 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 </ul>
 <h4>TOH-Pkoの役職</h4>
 <ul>
+
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル">波動砲ジャッカル</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/弾">弾</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/狩人">狩人</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ハッピージェスター">ハッピージェスター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ドールベトレイヤー">ドールベトレイヤー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マーメイド">マーメイド</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/弁護士">弁護士</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/追跡者">追跡者</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スクラッチャー">スクラッチャー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/決闘者">決闘者</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/チャッター">チャッター</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/キューピッド">キューピッド</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/自殺志願者">自殺志願者</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/狩人">狩人</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ドラキュラ">ドラキュラ</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/イーター">イーター</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ブラスト">ブラスト</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/自殺願望者">自殺願望者</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ゾンビ">ゾンビ</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/アマテラス">アマテラス</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スクラッチャー">スクラッチャー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ルーラー">ルーラー</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/神">神</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ヴァニティ">ヴァニティ</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/陰陽師">陰陽師</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/式神">式神</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/フリーター">フリーター</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マグロ">マグロ</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スペランカー">スペランカー</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/神">神</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/パブロフのオーナー">パブロフのオーナー</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/パブロフの犬">パブロフの犬</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンドマスター">スタンドマスター</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンド">スタンド</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/決闘者">決闘者</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/独裁者">独裁者</a></li>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/バッドガール">バッドガール</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/バットガール">バットガール</a></li>
+<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/フリーター">フリーター</a></li>
+
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
