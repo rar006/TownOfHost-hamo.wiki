@@ -26,6 +26,8 @@
 ・[[孤独な狼]]<br>
 ・[[クロックワーカー]]<br>
 ・[[アブダクター]]<br>
+・[[ブレーマー]]<br>
+・[[ノヴァ]]<br>
 <h4>TOH-Pkoの役職</h4>
 ※TOH-PKOのWikiページに移動します<br>
 <ul>
@@ -128,6 +130,7 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 ・[[マッドインビジブル]]<br>
 ・[[マッドマジック]]<br>
 ・[[マッドセンダー]]<br>
+・[[マッドカインド]]<br>
 <h4>TOH-Pkoの役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ブラックサンタ">ブラックサンタ</a></li>
@@ -170,6 +173,7 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 ・[[サーマウント]]<br>
 ・[[記憶復元者]]<br>
 ・[[センダー]]<br>
+・[[ナイスハッカー]]<br>
 <h4>TOH-Pkoで仕様が変更された役職</h4>
 <ul>
 
@@ -371,6 +375,8 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 
 <details close>
 <summary>コンビネーション役職</summary>
+<h4>TOH-hmで追加された役職</h4>
+・[[ロミオ]]と[[ジュリエット]]<br>
 <h4>TOHPKOの役職</h4>
 <ul>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/加虐者と被虐者">加虐者と被虐者</a></li>
