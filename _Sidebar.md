@@ -30,12 +30,11 @@
 ・[[アブダクター]]<br>
 ・[[ブレーマー]]<br>
 ・[[ノヴァ]]<br>
-<h4>バニラ役職</h4>
-・インポスター<br>
-・[[シェイプシフター]]<br>
+
+<h4>TOH-hmで仕様が変更された役職</h4>
 ・[[ファントム]]<br>
 ・[[バイパー]]<br>
-
+・[[記憶喪失者]]<br>
 <h4>TOH-Pkoの役職</h4>
 ※TOH-PKOのWikiページに移動します<br>
 <ul>
@@ -66,8 +65,7 @@
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ミニマリスト">ミニマリスト</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ホオジロザメ">ホオジロザメ</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルバインダー">ソウルバインダー</a></li>
-<li><a
-href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">ソウルスレイブ</a></li>
+<li><ahref="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">ソウルスレイブ</a></li>
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/プレデター">プレデター</a></li>
 
 </ul>
@@ -124,7 +122,6 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リローダー">リローダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/クイックキラー">クイックキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノーティファー">ノーティファー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/記憶喪失者">記憶喪失者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ボーダーキラー">ボーダーキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デクレッシェンド">デクレッシェンド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インポスター役職の設定">インポスター役職の設定</a></li>
