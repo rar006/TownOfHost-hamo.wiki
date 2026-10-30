@@ -98,7 +98,7 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/メアー">メアー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プログレスキラー">プログレスキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インサイダー">インサイダー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
+  <li>[[カモフラージャー]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モグラ">モグラ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アンチレポーター">アンチレポーター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレイサー">イレイサー</a></li>
