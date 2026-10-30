@@ -30,6 +30,12 @@
 ・[[アブダクター]]<br>
 ・[[ブレーマー]]<br>
 ・[[ノヴァ]]<br>
+<h4>バニラ役職</h4>
+・インポスター<br>
+・[[シェイプシフター]]<br>
+・[[ファントム]]<br>
+・[[バイパー]]<br>
+
 <h4>TOH-Pkoの役職</h4>
 ※TOH-PKOのWikiページに移動します<br>
 <ul>
@@ -139,7 +145,6 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/マッドサイコ">マッドサイコ</a></li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
-
 ※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト">マッドメイト</a></li>
@@ -176,6 +181,16 @@ href="https://github.com/satokazoku/TownOfHost-Pko/wiki/ソウルスレイブ">�
 ・[[記憶復元者]]<br>
 ・[[センダー]]<br>
 ・[[ナイスハッカー]]<br>
+
+<h4>バニラ役職</h4>
+・クルーメイト<br>
+・[[エンジニア]]<br>
+・[[科学者]]<br>
+・[[トラッカー]]<br>
+・[[ノイズメーカー]]<br>
+・[[探偵]]<br>
+・[[ジャッジ]]<br>
+
 <h4>TOH-Pkoで仕様が変更された役職</h4>
 <ul>
 
