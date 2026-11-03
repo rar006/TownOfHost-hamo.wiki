@@ -49,7 +49,5 @@ AmongUsバージョン : **17.3.0**~<br>
 　<br>
  まっちゃ(Bot関係責任者)<br>
 　<br>
-pathyPhysical(mod使用画像提供者)<br>
- [X](https://x.com/PPhysicalllllll)<br>
  yuki(管理者)<br>
 　本当に紹介するものがないので:[[おまけ]]
